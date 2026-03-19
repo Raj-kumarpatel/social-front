@@ -1,0 +1,89 @@
+# ------------------------------
+# Node and dependency folders
+# ------------------------------
+node_modules
+bower_components
+
+# ------------------------------
+# Build and cache folders
+# ------------------------------
+dist
+build
+.vite
+.cache
+.temp
+coverage
+
+# ------------------------------
+# TypeScript build info
+# ------------------------------
+*.tsbuildinfo
+
+# ------------------------------
+# Environment and system files
+# ------------------------------
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# ------------------------------
+# Logs and lock files
+# ------------------------------
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ------------------------------
+# Version control and CI configs
+# ------------------------------
+.git
+.gitignore
+.github
+.gitlab
+.gitlab-ci.yml
+
+# ------------------------------
+# Compiled / generated files
+# ------------------------------
+*.min.js
+*.min.css
+*.bundle.js
+*.map
+
+# ------------------------------
+# Public and static assets
+# ------------------------------
+public/
+assets/
+static/
+*.svg
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.ico
+*.webp
+
+# ------------------------------
+# Docs and misc folders
+# ------------------------------
+docs/
+tmp/
+scripts/
+notes/
+
+# ------------------------------
+# Editor / IDE files
+# ------------------------------
+.vscode
+.idea
+
+# ------------------------------
+# Misc patterns
+# ------------------------------
+*.lock
+*.log
